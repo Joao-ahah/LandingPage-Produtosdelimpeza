@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { motion } from "framer-motion";
-import { Lead } from "@/entities/Lead";
+import { Lead } from "@/Entities/Lead";
 import { SendEmail } from "@/integrations/Core";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
